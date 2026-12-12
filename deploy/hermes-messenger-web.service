@@ -1,0 +1,14 @@
+[Unit]
+Description=Hermes Messenger private control panel
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/hermes-messenger-autoreply
+EnvironmentFile=-%h/.config/hermes-messenger-autoreply/runtime.env
+ExecStart=%h/.local/share/hermes-messenger-autoreply/.venv/bin/python -E %h/.local/share/hermes-messenger-autoreply/settings_web.py
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,15 @@
+[Unit]
+Description=Hermes Messenger inbox watcher
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/.local/share/hermes-messenger-autoreply
+EnvironmentFile=-%h/.config/hermes-messenger-autoreply/runtime.env
+ExecStart=%h/.local/share/hermes-messenger-autoreply/.venv/bin/python -I %h/.local/share/hermes-messenger-autoreply/run_autoreply.py
+UMask=0077
+Restart=on-failure
+RestartSec=15
+
+[Install]
+WantedBy=default.target

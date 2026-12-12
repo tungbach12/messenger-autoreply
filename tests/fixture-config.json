@@ -1,0 +1,11 @@
+{
+  "owner_name": "chủ tài khoản",
+  "contacts": [
+    {"thread_id":"900000001","slug":"contact-a","title":"An Demo","profile":"fake-a","coffee_pings":true},
+    {"thread_id":"900000002","slug":"contact-b","title":"Bình Demo","profile":"fake-b"}
+  ],
+  "verified_sender_overrides": [
+    {"thread_id":"900000003","title":"Chat Demo","nickname_composer":true},
+    {"thread_id":"900000004","title":"Chi Demo","sender_aliases":["Chi"]}
+  ]
+}

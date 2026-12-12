@@ -1,0 +1,16 @@
+/.venv/
+/venv/
+/state/
+/config.local.json
+/*.local.env
+.env
+.env.*
+*.sqlite*
+*.db
+*.db-*
+*.pem
+*.key
+*.bak*
+__pycache__/
+*.pyc
+.browser-profile/
